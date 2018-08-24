@@ -15,7 +15,7 @@ Further the generated code has lots of content preview provided as Javadoc.
 
 ## How to generate the Java Facade using Apache Ant
 
-See the [Getting Started Guide](./Getting-Started).
+See the [Getting Started Guide](.).
 
 Basically you have to provide following information within the i18nBinder.properties: 
 
