@@ -85,4 +85,4 @@ the run:
 ant createJavaFacade
 ```
 
-See also [Java Facade](./JavaFacade.md)
+See also [Java Facade](./Java-Facade)
