@@ -20,7 +20,7 @@ If i18nbinder will be used as a maven plugin it can be included with the followi
         <version> 0.1.18-SNAPSHOT </version>
 ```
 
-See an example under [Maven Plugin](../Maven-Plugin).
+See an example under [Maven Plugin](./Maven-Plugin).
 
 ## Usage
 
